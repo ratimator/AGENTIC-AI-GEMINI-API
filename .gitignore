@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+SOP_Generator/.env
+temp_files/Air_ticket_booking_instructions_dated_16_06_2022_0.pdf
+temp_files/content_temp.pdf
+temp_files/generated_sop_1774770855.pdf
+temp_files/toc_temp.pdf
+SOP_Generator/test code.ipynb
